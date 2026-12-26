@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Tests, linters and local builds
+.pytest_tmp/
+.pytest_cache/
+.ruff_cache/
+.smoke/
+build/
+dist/
+*.log
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# Local portable saves
+data/
